@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow",
+  "description": "A clean, interactive To-Do application with smooth animations and task filtering.",
+  "requestFramePermissions": []
+}
